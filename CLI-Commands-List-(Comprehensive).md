@@ -55,3 +55,62 @@ This section will list and explain the purpose of each command MCTowns uses.
     >Attempts to release as much memory that MCTowns is using as is possible. Anything that would be lost on a reload will be lost (will NOT mess up regions or your Towns).
 
 ## /town
+* /town add territory <territory name> (-admin)
+
+    >Adds a new territory to the town. The player must have a WorldEdit selection made. Based on the config, a mayor running this command without the -admin flag may be charged money for the Territory. Running the command with the -admin flag will bypass the economy completely. If mayors are not allowed to add territories, the -admin flag must be used by an admin who is adding a Territory to a town for a mayor.
+
+* /town add player <player name>
+
+    >Issues an invitation to the specified player, inviting them to join the town.
+
+* /town add assistant <resident name>
+
+    >Promotes a resident to an assistant for the town.
+
+* /town remove territory <territory name>
+
+    > Removes the specified territory from the town, as well as all its districts and all plots in those districts.
+
+* /town remove assistant <assistant name>
+
+    >Demotes the specified assistant back to a normal resident. 
+
+* /town remove player <player name> (r)
+
+    >Removes the specified player from the town. If the r flag is added to the end, the removal is _recursive_ and will remove the player from all plots, all districts, and all territories in the town.
+
+* /town remove invite <player name> (all)
+
+    >Revokes all issued and pending invitations that have been issued by this town if the "all" flag is added to the end. Otherwise, just removes the invite for the specified player.
+
+* /town remove request <player name> (all)
+
+    >Denies all pending requests to join the town if the "all" flag is used. Otherwise, just denies the specified player's request.
+
+* /town remove self
+
+    >Removes you from your town.
+
+* /town list players
+
+    >Lists all players in the town.
+
+* /town list territories
+
+    >Lists all territories in the town
+
+* /town list requests
+
+    >Lists all pending join requests for the town
+
+* /town list invites
+
+    >Lists all pending join invites for the town
+
+* /town active set <town name>
+
+    >Sets your active town to the specified town.
+
+* /town active reset
+
+    >Sets your active town to the town you are a member of. Normally, this command only needs to be run under one condition: Your town has been created and the server has not been restarted (or the plugin hasn't been purged) since the town was made. This command is only here for the off-chance that you manage to somehow displace your active town, and has no permission node associated with it.
