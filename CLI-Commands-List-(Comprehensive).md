@@ -167,56 +167,112 @@ This section will list and explain the purpose of each command MCTowns uses.
 
 * /territory add player <player name>
 
+    >Adds the specified player as a member of the territory. This gives the player unrestricted access to modify blocks through the _entire_ region and _all_ of its children regions.
+
 * /territory add district <district name>
+
+    >Adds a new district to the Territory. You must have a WE selection made.
 
 * /territory remove player <player name> (r)
 
+    >Removes the specified player from the region. If the "r" flag is added, the removal will behave _recursively_.
+
 * /territory remove district <district name>
+
+    >Removes the specified district from the Territory, as well as all of the district's children.
 
 * /territory list players
 
+    >Lists all players who are members of the Territory.
+
 * /territory list districts
+
+    >Lists all districts in the territory.
 
 * /territory active set <territory name>
 
+    >Sets your active territory.
+
 * /territory flag <flag name> (flag arguments)
+
+    >Modifies the specified WorldGuard flag for this region. If any arguments are supplied, it will try to alter the existing flag of that name if there is one, or create a new flag if not. If no arguments are supplied, the specified flag will be removed from the region.
 
 ##/district
 
 * /district add player <player name>
 
+    >Adds the specified player as a member of the district.
+
 * /district add plot <plot name>
+
+    >Adds a new plot to the district. You need to have a WE selection made for this.
 
 * /district remove player <player name> (r)
 
+    >Removes the specified player from the district. If the "r" flag is added, the removal will behave _recursively_.
+
 * /district remove plot <plot name>
+
+    >Removes the specified plot from the district.
 
 * /district list players
 
+    >Lists all players who are members of the district.
+
 * /district list plots
+
+    >Lists all plots in the district.
 
 * /district active set <district name>
 
+    >Sets your active district.
+
 * /district flag <flag name> (flag arguments)
+
+    >Modifies the specified WorldGuard flag for this region. If any arguments are supplied, it will try to alter the existing flag of that name if there is one, or create a new flag if not. If no arguments are supplied, the specified flag will be removed from the region.
 
 ##/plot
 
 * /plot add player <player name>
 
-* /plot remove player <player name> (r)
+    >Adds the player to the plot as its owner.
+
+* /plot add guest <player name>
+
+    >Adds the player to the plot as a guest. This command can be used by the owner of the plot to add friends to it.
+
+* /plot remove player <player name>
+
+    >Removes a player from the plot. Regardless of whether the player was a guest or owner, the player gets removed. 
 
 * /plot list players
 
+    >Lists all players (guests and owners) who are in the plot.
+
 * /plot active set <plot name> (q)
+
+    >Sets your active plot. If the "q" flag is added, it performs a quick-select, which only requires your active Town be set. It will figure out and set your active Territory, District and Plot such that your active plot will be the specified plot, and the district and territory will be the parents of the plot.
 
 * /plot flag <flag name> (flag arguments)
 
+    >Modifies the specified WorldGuard flag for this region. If any arguments are supplied, it will try to alter the existing flag of that name if there is one, or create a new flag if not. If no arguments are supplied, the specified flag will be removed from the region.
+
 * /plot economy setprice <amount>
+
+    >Sets the price of the plot to <amount>
 
 * /plot economy forsale <true/false>
 
+    >Puts the plot up for sale, or takes it down.
+
 * /plot sign build
+
+    >Erects the "for sale" sign for the plot. If the sign is already up, then it simply updates it.
 
 * /plot sign demolish
 
+    >Demolishes the "for sale" sign for the plot.
+
 * /plot sign setpos
+
+    >Sets the position of the plot's "for sale" sign to the location that you are looking at. Only works for blocks on the floor with at least one clear block above them.
