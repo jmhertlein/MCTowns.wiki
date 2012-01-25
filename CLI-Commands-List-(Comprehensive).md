@@ -163,6 +163,10 @@ This section will list and explain the purpose of each command MCTowns uses.
 
     >Sets the new MOTD.
 
+* /town pvp friendlyfire <on/off>
+
+    >Turns friendly fire on or off for your town if the config allows for MCTowns to manage PvP.
+
 ##/territory
 
 * /territory add player <player name>
