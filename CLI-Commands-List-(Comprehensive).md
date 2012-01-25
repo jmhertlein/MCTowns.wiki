@@ -114,3 +114,109 @@ This section will list and explain the purpose of each command MCTowns uses.
 * /town active reset
 
     >Sets your active town to the town you are a member of. Normally, this command only needs to be run under one condition: Your town has been created and the server has not been restarted (or the plugin hasn't been purged) since the town was made. This command is only here for the off-chance that you manage to somehow displace your active town, and has no permission node associated with it.
+
+* /town bank deposit <block name> <amount>
+
+    >Deposits the indicated amount of the specified block into your town's block bank.
+
+* /town bank deposit hand <amount>
+
+    >Deposits the indicated amount of whatever is in your hand into your town's block bank.
+
+* /town bank deposit currency <amount>
+
+    >Deposits the indicated amount of currency into your town's coffers. Requires the economy be enabled.
+
+* /town bank withdraw <block name> <amount>
+
+    >Withdraws the specified amount of the indicated block from your town's block bank.
+
+* /town bank withdraw currency <amount>
+
+    >Withdraws the specified amount of currency from your town's coffers.
+
+* /town spawn
+
+    >Teleports you to your town's spawn.
+
+* /town spawn set
+
+    >Sets your town spawn to the location you are currently at.
+
+* /town spawn <town name>
+
+    >Teleports you to the spawn of the indicated town.
+
+* /town economy buyableplots <true/false>
+
+    >Sets whether or not plots are for sale in your town.
+
+* /town economy economyjoins <true/false>
+
+    >Sets whether or not a player can join your town by buying a plot (If set to false, will prevent non-residents from buying plots.)
+
+* /town motd
+
+    >Displays your town's message of the day
+
+* /town motd set <new motd>
+
+    >Sets the new MOTD.
+
+##/territory
+
+* /territory add player <player name>
+
+* /territory add district <district name>
+
+* /territory remove player <player name> (r)
+
+* /territory remove district <district name>
+
+* /territory list players
+
+* /territory list districts
+
+* /territory active set <territory name>
+
+* /territory flag <flag name> (flag arguments)
+
+##/district
+
+* /district add player <player name>
+
+* /district add plot <plot name>
+
+* /district remove player <player name> (r)
+
+* /district remove plot <plot name>
+
+* /district list players
+
+* /district list plots
+
+* /district active set <district name>
+
+* /district flag <flag name> (flag arguments)
+
+##/plot
+
+* /plot add player <player name>
+
+* /plot remove player <player name> (r)
+
+* /plot list players
+
+* /plot active set <plot name> (q)
+
+* /plot flag <flag name> (flag arguments)
+
+* /plot economy setprice <amount>
+
+* /plot economy forsale <true/false>
+
+* /plot sign build
+
+* /plot sign demolish
+
+* /plot sign setpos
