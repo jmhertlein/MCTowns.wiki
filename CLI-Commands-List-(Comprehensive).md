@@ -2,11 +2,11 @@
 This section will list and explain the purpose of each command MCTowns uses.
 
 ## /mct
-* /mct info player <player name>
+* /mct info player [player name]
 
     >Prints information about the specified player.
 
-* /mct info town <town name>
+* /mct info town [town name]
 
     >Prints information about the specified town.
 
