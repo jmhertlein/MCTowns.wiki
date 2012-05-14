@@ -50,10 +50,6 @@ This section will list and explain the purpose of each command MCTowns uses.
 
 * Attempts to convert a given WorldGuard region into a Territory. The given WG region will be made the Territory, a District with the same region as the Territory will be made, and all child plots of the WG region will be transferred to the new District region. Applies all special MCTowns-specific naming conventions.
 
- /mct purge
-
-* Attempts to release as much memory that MCTowns is using as is possible. Anything that would be lost on a reload will be lost (will NOT mess up regions or your Towns).
-
 ==  /town
  /town add territory <territory name> (-admin)
 
@@ -169,6 +165,10 @@ This section will list and explain the purpose of each command MCTowns uses.
 
 ==  /territory
 
+ /territory redefine
+
+* Updates the bounds of your active territory to your current WE selection. Requires a WE selection be made. Selection must still be within parent region.
+
  /territory add player <player name>
 
 * Adds the specified player as a member of the territory. This gives the player unrestricted access to modify blocks through the _entire_ region and _all_ of its children regions.
@@ -177,9 +177,9 @@ This section will list and explain the purpose of each command MCTowns uses.
 
 * Adds a new district to the Territory. You must have a WE selection made.
 
- /territory remove player <player name> (r)
+ /territory remove player <player name> (-r)
 
-* Removes the specified player from the region. If the "r" flag is added, the removal will behave _recursively_.
+* Removes the specified player from the region. If the "-r" flag is added, the removal will behave _recursively_.
 
  /territory remove district <district name>
 
@@ -202,6 +202,10 @@ This section will list and explain the purpose of each command MCTowns uses.
 * Modifies the specified WorldGuard flag for this region. If any arguments are supplied, it will try to alter the existing flag of that name if there is one, or create a new flag if not. If no arguments are supplied, the specified flag will be removed from the region.
 
 ==  /district
+
+ /district redefine
+
+* Updates the bounds of your active district to your current WE selection. Requires a WE selection be made. Selection must still be within parent region.
 
  /district add player <player name>
 
@@ -236,6 +240,10 @@ This section will list and explain the purpose of each command MCTowns uses.
 * Modifies the specified WorldGuard flag for this region. If any arguments are supplied, it will try to alter the existing flag of that name if there is one, or create a new flag if not. If no arguments are supplied, the specified flag will be removed from the region.
 
 ==  /plot
+
+ /plot redefine
+
+* Updates the bounds of your active plot to your current WE selection. Requires a WE selection be made. Selection must still be within parent region.
 
  /plot add player <player name>
 
