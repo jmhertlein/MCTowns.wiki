@@ -9,8 +9,8 @@ MCTowns strives to improve the WorldGuard-centric approach. Indeed, MCTowns can 
 
 ## Installation
 * [Download](https://github.com/jmhertlein/MCTowns/wiki/Download-Methods)
-* Install
-* Configure
+* [Install](https://github.com/jmhertlein/MCTowns/wiki/Installation-Guide)
+* [Configure](https://github.com/jmhertlein/MCTowns/wiki/Configuration)
 
 ## Usage
 * Concepts
