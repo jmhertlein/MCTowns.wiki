@@ -201,43 +201,6 @@ This section will list and explain the purpose of each command MCTowns uses.
 
 * Modifies the specified WorldGuard flag for this region. If any arguments are supplied, it will try to alter the existing flag of that name if there is one, or create a new flag if not. If no arguments are supplied, the specified flag will be removed from the region.
 
-==  /district
-
- /district redefine
-
-* Updates the bounds of your active district to your current WE selection. Requires a WE selection be made. Selection must still be within parent region.
-
- /district add player <player name>
-
-* Adds the specified player as a member of the district.
-
- /district add plot <plot name>
-
-* Adds a new plot to the district. You need to have a WE selection made for this.
-
- /district remove player <player name> (r)
-
-* Removes the specified player from the district. If the "r" flag is added, the removal will behave _recursively_.
-
- /district remove plot <plot name>
-
-* Removes the specified plot from the district.
-
- /district list players
-
-* Lists all players who are members of the district.
-
- /district list plots
-
-* Lists all plots in the district.
-
- /district active set <district name>
-
-* Sets your active district.
-
- /district flag <flag name> (flag arguments)
-
-* Modifies the specified WorldGuard flag for this region. If any arguments are supplied, it will try to alter the existing flag of that name if there is one, or create a new flag if not. If no arguments are supplied, the specified flag will be removed from the region.
 
 ==  /plot
 
