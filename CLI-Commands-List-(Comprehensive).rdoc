@@ -46,10 +46,6 @@ This section will list and explain the purpose of each command MCTowns uses.
 
 * Confirms the purchase of a plot.
 
- /mct convert <town name> <parent region name> <desired district name>
-
-* Attempts to convert a given WorldGuard region into a Territory. The given WG region will be made the Territory, a District with the same region as the Territory will be made, and all child plots of the WG region will be transferred to the new District region. Applies all special MCTowns-specific naming conventions.
-
 ==  /town
  /town add territory <territory name> (-admin)
 
@@ -65,7 +61,7 @@ This section will list and explain the purpose of each command MCTowns uses.
 
  /town remove territory <territory name>
 
-* Removes the specified territory from the town, as well as all its districts and all plots in those districts.
+* Removes the specified territory from the town, as well as all its plots.
 
  /town remove assistant <assistant name>
 
@@ -73,7 +69,7 @@ This section will list and explain the purpose of each command MCTowns uses.
 
  /town remove player <player name> (r)
 
-* Removes the specified player from the town. If the r flag is added to the end, the removal is _recursive_ and will remove the player from all plots, all districts, and all territories in the town.
+* Removes the specified player from the town. If the r flag is added to the end, the removal is _recursive_ and will remove the player from all plots and all territories in the town.
 
  /town remove invite <player name> (all)
 
@@ -173,25 +169,25 @@ This section will list and explain the purpose of each command MCTowns uses.
 
 * Adds the specified player as a member of the territory. This gives the player unrestricted access to modify blocks through the _entire_ region and _all_ of its children regions.
 
- /territory add district <district name>
+ /territory add plot <plot name>
 
-* Adds a new district to the Territory. You must have a WE selection made.
+* Adds a new Plot to the Territory. You must have a WE selection made.
 
  /territory remove player <player name> (-r)
 
 * Removes the specified player from the region. If the "-r" flag is added, the removal will behave _recursively_.
 
- /territory remove district <district name>
+ /territory remove Plot <plot name>
 
-* Removes the specified district from the Territory, as well as all of the district's children.
+* Removes the specified plot from the Territory.
 
  /territory list players
 
 * Lists all players who are members of the Territory.
 
- /territory list districts
+ /territory list plots
 
-* Lists all districts in the territory.
+* Lists all plots in the territory.
 
  /territory active set <territory name>
 
@@ -226,7 +222,7 @@ This section will list and explain the purpose of each command MCTowns uses.
 
  /plot active set <plot name> (q)
 
-* Sets your active plot. If the "q" flag is added, it performs a quick-select, which only requires your active Town be set. It will figure out and set your active Territory, District and Plot such that your active plot will be the specified plot, and the district and territory will be the parents of the plot.
+* Sets your active plot. If the "q" flag is added, it performs a quick-select, which only requires your active Town be set. It will figure out and set your active Territory and Plot such that your active plot will be the specified plot, and the territory will be the parents of the plot.
 
  /plot flag <flag name> (flag arguments)
 
