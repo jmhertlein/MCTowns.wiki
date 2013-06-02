@@ -30,3 +30,6 @@ Example:
 Things to note:
 * In order to prevent name clashes, MCTowns uses "fully qualified" names when it actually saves regions. The format is: (town name)_plot_(plot name).
 * You can see the fully qualified names of all plots in a territory by running the command `/territory list plots`
+
+# Inviting Players to Join Your Town
+To find out how to actually get people into your town, check the [Joining and Leaving Towns page.](https://github.com/jmhertlein/MCTowns/wiki/Joining-and-Leaving-Towns)
