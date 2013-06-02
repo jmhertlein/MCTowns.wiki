@@ -20,9 +20,9 @@ MCTowns strives to improve the WorldGuard-centric approach. Indeed, MCTowns can 
 * [Creating and Managing Towns (Admin)](https://github.com/jmhertlein/MCTowns/wiki/Creating-and-Managing-Towns-(Admin\))
 * [Managing Your Town (Mayor)](https://github.com/jmhertlein/MCTowns/wiki/Managing-Your-Town-(Mayor\))
 * [Joining and Leaving Towns](https://github.com/jmhertlein/MCTowns/wiki/Joining-and-Leaving-Towns)
-* [Tools|](http://dev.bukkit.org/bukkit-mods/mctowns/pages/topical-overview/)
-* [Backups|](http://dev.bukkit.org/bukkit-mods/mctowns/pages/topical-overview/)
+* [|Tools|](http://dev.bukkit.org/bukkit-mods/mctowns/pages/topical-overview/)
+* [|Backups|](http://dev.bukkit.org/bukkit-mods/mctowns/pages/topical-overview/)
 * Metrics Collection
-* [Automatic Bug Reporting|](http://dev.bukkit.org/bukkit-mods/mctowns/pages/automatic-bug-reporting/)
+* [|Automatic Bug Reporting|](http://dev.bukkit.org/bukkit-mods/mctowns/pages/automatic-bug-reporting/)
 
-| Indicates a page which still needs to be migrated from dev.bukkit.org.
+|| Indicates a page which still needs to be migrated from dev.bukkit.org.
