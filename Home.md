@@ -13,7 +13,7 @@ MCTowns strives to improve the WorldGuard-centric approach. Indeed, MCTowns can 
 * [Configure](https://github.com/jmhertlein/MCTowns/wiki/Configuration)
 
 ## Usage
-* Concepts
+* [Concepts](https://github.com/jmhertlein/MCTowns/wiki/Concepts)
 * [Commands](https://github.com/jmhertlein/MCTowns/wiki/CLI-Commands-List-(Comprehensive\))
 
 ## Topics
