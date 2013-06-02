@@ -1,6 +1,8 @@
 By default, MCTowns uses an invitation/request system to get players into towns. It's probably easiest to explain by example.
 
-Suppose Alice has a town. Bob wants to join Alice's town.
+Scenario:
+* Alice has a town. 
+* Bob wants to join Alice's town.
 
 Method 1:
 
