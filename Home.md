@@ -11,6 +11,7 @@ MCTowns strives to improve the WorldGuard-centric approach. Indeed, MCTowns can 
 * [Download](https://github.com/jmhertlein/MCTowns/wiki/Download-Methods)
 * [Install](https://github.com/jmhertlein/MCTowns/wiki/Installation-Guide)
 * [Configure](https://github.com/jmhertlein/MCTowns/wiki/Configuration)
+* [|Permissions|](http://dev.bukkit.org/bukkit-mods/mctowns/pages/permission-nodes/)
 
 ## Usage
 * [Concepts](https://github.com/jmhertlein/MCTowns/wiki/Concepts)
