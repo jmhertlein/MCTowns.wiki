@@ -21,6 +21,6 @@ MCTowns strives to improve the WorldGuard-centric approach. Indeed, MCTowns can 
 * Managing Your Town (Mayor)
 * Joining and Leaving Towns
 * Tools
-* Region Types
 * Backups
 * Metrics Collection
+* Automatic Bug Reporting
