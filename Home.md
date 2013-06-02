@@ -17,7 +17,7 @@ MCTowns strives to improve the WorldGuard-centric approach. Indeed, MCTowns can 
 * [Commands](https://github.com/jmhertlein/MCTowns/wiki/CLI-Commands-List-(Comprehensive\))
 
 ## Topics
-* Creating and Managing Towns (Admin)
+* [Creating and Managing Towns (Admin)](https://github.com/jmhertlein/MCTowns/wiki/Creating-and-Managing-Towns-(Admin\))
 * Managing Your Town (Mayor)
 * Joining and Leaving Towns
 * Tools
