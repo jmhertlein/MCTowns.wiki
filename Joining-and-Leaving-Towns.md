@@ -19,17 +19,17 @@ This has two advantages:
 # Sending Invitations
 Mayors are responsible for sending out invitations.
 
-To send an invitation, run the command `/town add player <player name>`
-To cancel an invitation, run the command `/town remove invite <player name>`
+* To send an invitation, run the command `/town add player <player name>`
+* To cancel an invitation, run the command `/town remove invite <player name>`
 
 # Submitting Requests
 Players can submit requests to join towns.
 
-To submit a request, run the command `/mct join <town name>`
-To withdraw a request, run  `</mct cancel <town name>`
+* To submit a request, run the command `/mct join <town name>`
+* To withdraw a request, run  `</mct cancel <town name>`
 
 # Rejecting Invitations and Refusing Requests
 Sometimes things just aren't meant to be.
 
-To refuse a request (as a mayor), run `/town remove request <player name>`
-To reject an invitation (as a player), run `/mct refuse <town name>`
+* To refuse a request (as a mayor), run `/town remove request <player name>`
+* To reject an invitation (as a player), run `/mct refuse <town name>`
