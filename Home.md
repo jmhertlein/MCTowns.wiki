@@ -14,7 +14,7 @@ MCTowns strives to improve the WorldGuard-centric approach. Indeed, MCTowns can 
 
 ## Usage
 * Concepts
-* [Commands](https://github.com/jmhertlein/MCTowns/wiki/CLI-Commands-List-(Comprehensive))
+* [Commands](https://github.com/jmhertlein/MCTowns/wiki/CLI-Commands-List-(Comprehensive\))
 
 ## Topics
 * Creating and Managing Towns (Admin)
