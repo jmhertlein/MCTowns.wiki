@@ -13,7 +13,7 @@ Download the latest file from the [MCTowns BukkitDev file list.](http://dev.bukk
 You also need the dependencies, see below.
 
 ## Source
-If you're one to do this, you probably don't need a tutorial for it. 
+If you're one to do this, you probably don't need a tutorial for it. `master` is the stable branch, and in general, the latest build on the BukkitDev file listing was built from `HEAD` of `master`.
 
 ## Dependencies
 * [WorldEdit](http://dev.bukkit.org/server-mods/worldedit/)
