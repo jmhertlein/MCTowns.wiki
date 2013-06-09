@@ -1,3 +1,7 @@
+## Overview
+
+MCTowns uses the built-in Bukkit permission API, so any permission management plugin that support it will work with MCTowns. Note that while MCTowns uses Vault, it only uses it for economy features, NOT for permissions.
+
 ## Nodes
 
 * `mct.admin` - Designates the player is an MCTowns admin. The player can act as a mayor for any town, and has access to all commands
@@ -7,3 +11,7 @@
 * `mct.createtown` - Allows the player to create towns.
 * `mct.withdrawoutside` - Allows the player to withdraw blocks from outside of the border of their town
 * `mct.flag` - Allows the player, if they're a mayor, to flag regions in their town.
+
+## Recommendation
+
+I generally give admins and myself `mct.admin` so that they can make towns, distribute territories, etc. I give all players `mct.warp` and `mct.warpforeign` so that they can get back to their town, and explore other towns.
