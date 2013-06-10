@@ -4,6 +4,6 @@ This page details the various utility features that MCTowns provides. They are n
 
 ## Utility List
 
-* QuickSelect Tool
-* EasyRegions Tool
+* [QuickSelect Tool](http://dev.bukkit.org/bukkit-mods/mctowns/pages/quick-select-tool/)
+* [EasyRegions Tool](http://dev.bukkit.org/bukkit-mods/mctowns/pages/easy-regions-create-regions-with-fences-and-a-sign/)
 * Remote Administrative Client
