@@ -24,6 +24,6 @@ MCTowns strives to improve the WorldGuard-centric approach. Indeed, MCTowns can 
 * [|Tools|](http://dev.bukkit.org/bukkit-mods/mctowns/pages/topical-overview/)
 * [|Backups|](http://dev.bukkit.org/bukkit-mods/mctowns/pages/topical-overview/)
 * Metrics Collection
-* [|Automatic Bug Reporting|](http://dev.bukkit.org/bukkit-mods/mctowns/pages/automatic-bug-reporting/)
+* [Automatic Bug Reporting](https://github.com/jmhertlein/MCTowns/wiki/Automatic-Bug-Reporting)
 
 || Indicates a page which still needs to be migrated from dev.bukkit.org.
