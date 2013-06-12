@@ -143,10 +143,6 @@ This section will list and explain the purpose of each command MCTowns uses.
 
 * Sets whether or not plots are for sale in your town.
 
- /town economy economyjoins <true /false>
-
-* Sets whether or not a player can join your town by buying a plot (If set to false, will prevent non-residents from buying plots.)
-
  /town motd
 
 * Displays your town's message of the day
