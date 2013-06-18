@@ -25,5 +25,3 @@ MCTowns strives to improve the WorldGuard-centric approach. Indeed, MCTowns can 
 * Backups
 * Metrics Collection
 * [Automatic Bug Reporting](https://github.com/jmhertlein/MCTowns/wiki/Automatic-Bug-Reporting)
-
-|| Indicates a page which still needs to be migrated from dev.bukkit.org.
