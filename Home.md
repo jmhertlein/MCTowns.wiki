@@ -22,6 +22,6 @@ MCTowns strives to improve the WorldGuard-centric approach. Indeed, MCTowns can 
 * [Managing Your Town (Mayor)](https://github.com/jmhertlein/MCTowns/wiki/Managing-Your-Town-(Mayor\))
 * [Joining and Leaving Towns](https://github.com/jmhertlein/MCTowns/wiki/Joining-and-Leaving-Towns)
 * [Tools](https://github.com/jmhertlein/MCTowns/wiki/Tools)
-* Backups
+* [Backups](https://github.com/jmhertlein/MCTowns/wiki/Backups)
 * Metrics Collection
 * [Automatic Bug Reporting](https://github.com/jmhertlein/MCTowns/wiki/Automatic-Bug-Reporting)
