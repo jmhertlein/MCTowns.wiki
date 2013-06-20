@@ -29,3 +29,7 @@ MCTowns strives to improve the WorldGuard-centric approach. Indeed, MCTowns can 
 * [Backups](https://github.com/jmhertlein/MCTowns/wiki/Backups)
 * Metrics Collection
 * [Automatic Bug Reporting](https://github.com/jmhertlein/MCTowns/wiki/Automatic-Bug-Reporting)
+
+## How To Get Help
+* Join the MCTowns IRC channel: `#mctowns` at `irc.esper.net`. Don't have an IRC client? [Chat from your browser.](https://webchat.esper.net/)
+* [Send me a PM](http://dev.bukkit.org/home/send-private-message/) on [BukkitDev](http://dev.bukkit.org). You'll need to log in.
