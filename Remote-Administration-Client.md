@@ -20,3 +20,11 @@ There is none. Similar to minecraft.exe or minecraft.jar that you download from 
 
 ### Connecting
 Now, just type in the name of your server and click the green connect button. There you go!
+
+## Setting Up the Server
+1. Open the MCTowns plugin config file and set `remoteAdminServerEnabled: false` to be `remoteAdminServerEnabled: true`.
+2. Restart your minecraft server.
+3. Allow traffic (in and out) on port 3333 (or whatever port you specify in the MCTowns config) through your firewall/NAT system.
+4. For each player who will be allowed to use the client, tell them to follow the "Getting Started" steps to generate an identity file. You should place this file in `.../plugins/MCTowns/auth_keys/`.
+5. Optionally, edit the file and set their `group:` attribute to whatever permission group you want them to be in. See the page on [Configuring Remote Admin Client Permissions](#) for more information about groups and permissions. By default, they will be able to look at everything, but change nothing.
+6. No need to restart the server. Just tell the user it's okay to connect now.
