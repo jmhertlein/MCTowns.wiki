@@ -21,7 +21,7 @@ MCTowns strives to improve the WorldGuard-centric approach. Indeed, MCTowns can 
 * [Creating and Managing Towns (Admin)](https://github.com/jmhertlein/MCTowns/wiki/Creating-and-Managing-Towns-(Admin\))
 * [Managing Your Town (Mayor)](https://github.com/jmhertlein/MCTowns/wiki/Managing-Your-Town-(Mayor\))
 * [Joining and Leaving Towns](https://github.com/jmhertlein/MCTowns/wiki/Joining-and-Leaving-Towns)
-* Remote Administration Client
+* [Remote Administration Client](https://github.com/jmhertlein/MCTowns/wiki/Remote-Administration-Client)
 * [Tools](https://github.com/jmhertlein/MCTowns/wiki/Tools)
 * [Backups](https://github.com/jmhertlein/MCTowns/wiki/Backups)
 * Metrics Collection
