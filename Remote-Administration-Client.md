@@ -3,7 +3,7 @@ Since v2.2.0, MCTowns includes the MCT Remote Admin Client, a cross-platform (GN
 
 ## Getting Started
 ### Download
-The client can be downloaded from the BukkitDev file listing. 
+The client can be downloaded from the BukkitDev [file listing](http://dev.bukkit.org/bukkit-plugins/mctowns/files/). 
 
 ### Installation
 There is none. Similar to minecraft.exe or minecraft.jar that you download from minecraft.net, just double-click the file and it'll launch. A `.desktop` file is also available for GNU/Linux.
