@@ -37,13 +37,15 @@ The remote permission system is simple-yet-flexible. However, if you don't want 
 
 **NOTICE: IT IS IMPORTANT THAT YOU CHECK WHICH GROUP IS LISTED IN ANY IDENTITY (.pub) FILE YOU ARE ADDING TO THE AUTHORIZED KEYS DIRECTORY. IT'S TOTALLY POSSIBLE FOR A PLAYER TO EDIT THEIR FILE BEFORE THEY GIVE IT TO YOU, AND SET THEIR GROUP TO "admin" EVEN THOUGH THE DEFAULT IS "default".** 
 
-If it tells you anything about how important it was that you read the above notice, I actually held down Shift instead of just hitting Caps Lock in an attempt to convey how important it is to check which group an identity file says it's in before you add it.
+(If it tells you anything about how important it was that you read the above notice, I actually held down Shift instead of just hitting Caps Lock in an attempt to convey how important it is to check which group an identity file says it's in before you add it.)
 
-If you just want a player to be able to look, you don't have to do anything beyond add their identity to the `.../plugins/MCTowns/auth_keys/` directory.
+You won't need to mess with group definitions at all, so ignore the file `.../plugins/MCTowns/remote-config.yml` You just need to change the groups players are in.
 
-If you want a mayor to be able to do his mayor-stuff from the remote client, add his identity file, then edit it and change `group: default` to be `group: mayor`. He's now able to see everything, but only edit his own towns.
+* If you just want a player to be able to look, you don't have to do anything beyond add their identity to the `.../plugins/MCTowns/auth_keys/` directory. Their file should read `group: default`
 
-If you want a player to be able to edit everything (i.e. you've probably also given him the mct.admin permission node), add his identity file and edit it to change `group: default` to be `group: admin`.
+* If you want a mayor to be able to do his mayor-stuff from the remote client, add his identity file, then edit it and change `group: default` to be `group: mayor`. He's now able to see everything, but only edit his own towns.
+
+* If you want a player to be able to edit everything (i.e. you've probably also given him the mct.admin permission node), add his identity file and edit it to change `group: default` to be `group: admin`.
 
 ### Groups
 In `.../plugins/MCTowns/remote-config.yml` you will define groups, give them a type, a parent group, and a list of actions they are allowed to run. There are sane defaults that are generated on first run that you can either leave as-is, or study and modify to your own liking.
