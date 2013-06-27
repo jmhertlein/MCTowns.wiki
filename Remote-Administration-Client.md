@@ -73,6 +73,8 @@ Here's what the types do:
 * mayor - Regardless of what actions the group is authorized to do, members of a "mayor" group can only ever modify towns, territories, and plots of which they are the mayor.
 * admin - Regardless of what actions the group is authorized to do, members of an "admin" group can always modify any towns, territory, or plot that they can see. 
 
+The second subtlety is that there must ALWAYS be a group named "default". If you don't define one, one will be made internally (won't appear in the config) with no permissions and type "resident". This is important because remember, if you don't specify a group in an identity file, it'll be in the "default" group.
+
 ### List of Remote Actions
 These will go under the `authorized:` field in `remote-config.yml` in YAML list format. Refer to the default `remote-config.yml` for an example.
 
