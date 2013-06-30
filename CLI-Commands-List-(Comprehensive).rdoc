@@ -1,4 +1,3 @@
-= CLI Commands List (Comprehensive)
 This section will list and explain the purpose of each command MCTowns uses.
 
 ==  /mct
