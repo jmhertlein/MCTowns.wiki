@@ -31,5 +31,5 @@ MCTowns strives to improve the WorldGuard-centric approach. Indeed, MCTowns can 
 * [Automatic Bug Reporting](https://github.com/jmhertlein/MCTowns/wiki/Automatic-Bug-Reporting)
 
 ## How To Get Help
-* Join the MCTowns IRC channel: `#mctowns` at `irc.esper.net`. Don't have an IRC client? [Chat from your browser.](http://webchat.esper.net/?nick=&channels=mctowns) (**NOTE: When you join the channel, either say "Everdras" or "Everdras-Lap" depending on who is in the chat. This will get my attention. If you don't do this, I probably won't even know you're in the channel!**)
+* Join the MCTowns IRC channel: `#mctowns` at `irc.esper.net`. Don't have an IRC client? [Chat from your browser.](http://webchat.esper.net/?nick=&channels=mctowns) ( **NOTE: When you join the channel, either say "Everdras" or "Everdras-Lap" depending on who is in the chat. This will get my attention. If you don't do this, I probably won't even know you're in the channel!** )
 * [Send me a PM](http://dev.bukkit.org/home/send-private-message/) on [BukkitDev](http://dev.bukkit.org). You'll need to log in.
