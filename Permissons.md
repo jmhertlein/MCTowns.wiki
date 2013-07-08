@@ -4,7 +4,7 @@ MCTowns uses the built-in Bukkit permission API, so any permission management pl
 
 ## Nodes
 
-* `mct.admin` - Designates the player is an MCTowns admin. The player can act as a mayor for any town, and has access to all commands
+* `mct.admin` - Designates the player is an MCTowns admin. The player can act as a mayor for any town, and has access to all commands. Admins are, by default, the only ones who can create towns and territories.
 * `mct.removetown` - Allows the player to remove towns of which they are a mayor
 * `mct.warp` - Allows the player to warp to the spawn of a town of which they are a member.
 * `mct.warpforeign` - Allows the player to warp to the spawn of a town of which they are not a member.
