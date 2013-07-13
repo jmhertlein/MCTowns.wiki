@@ -19,4 +19,4 @@ If you're one to do this, you probably don't need a tutorial for it. `master` is
 * [WorldEdit](http://dev.bukkit.org/server-mods/worldedit/)
 * [WorldGuard](http://dev.bukkit.org/server-mods/worldguard/)
 * [Vault](http://dev.bukkit.org/server-mods/vault/)
-* EverCoreUtils (Included in the MCTowns Zip archive)
+* EverCoreUtils (Included in the MCTowns Zip archive, **only needed for v2.1.x and earlier**)
