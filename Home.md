@@ -1,4 +1,4 @@
-# MCTowns
+# ![MCT Logo](http://dev.bukkit.org/media/images/59/438/A3J5xlc1aGyh40P1bErYTAWces9h48OjD_TGSG6HurU.png)
 ## Abstract
 MCTowns is a town plugin, first and foremost. Its purpose is to bring towns to life and simplify the day-to-day tasks that are associated with running a town. It's capable of greatly reducing the workload of admins and mayors alike. MCTowns can even be integrated with an economy plugin to provide additional features.
 
