@@ -18,5 +18,5 @@ If you're one to do this, you probably don't need a tutorial for it. `master` is
 ## Dependencies
 * [WorldEdit](http://dev.bukkit.org/server-mods/worldedit/)
 * [WorldGuard](http://dev.bukkit.org/server-mods/worldguard/)
-* [Vault](http://dev.bukkit.org/server-mods/vault/)
+* [Vault](http://dev.bukkit.org/server-mods/vault/) (Only needed if you want to use the economy features)
 * EverCoreUtils (Included in the MCTowns Zip archive, **only needed for v2.1.x and earlier**)
