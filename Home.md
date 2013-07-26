@@ -26,6 +26,7 @@ MCTowns strives to improve the WorldGuard-centric approach. Indeed, MCTowns can 
 * [Backups](https://github.com/jmhertlein/MCTowns/wiki/Backups)
 * Metrics Collection
 * [Automatic Bug Reporting](https://github.com/jmhertlein/MCTowns/wiki/Automatic-Bug-Reporting)
+* [Tekkit Support](https://github.com/jmhertlein/MCTowns/wiki/Tekkit-Support)
 
 ## How To Get Help
 * Join the MCTowns IRC channel: `#mctowns` at `irc.esper.net`. Don't have an IRC client? [Chat from your browser.](http://webchat.esper.net/?nick=&channels=mctowns) ( **NOTE: When you join the channel, either say "Everdras" or "Everdras-Lap" depending on who is in the chat. This will get my attention. If you don't do this, I probably won't even know you're in the channel!** )
