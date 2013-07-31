@@ -15,3 +15,7 @@ MCTowns uses the built-in Bukkit permission API, so any permission management pl
 ## Recommendation
 
 I generally give admins and myself `mct.admin` so that they can make towns, distribute territories, etc. I give all players `mct.warp` and `mct.warpforeign` so that they can get back to their town, and explore other towns.
+
+## Let Mayors Make Towns But Not Delete Them
+
+You can accomplish this by giving them the "mct.createtown" node, and then addjusing the config to let mayors buy territories and then set the price per column to 0 (or whatever price you want).
