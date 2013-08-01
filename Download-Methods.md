@@ -1,8 +1,8 @@
 # Download
 ## Overview
 You have a few options for how to download MCTowns:
-* Prebuilt (binary only)
-* Source (You have to compile it yourself)
+* Prebuilt (binary only) (easiest)
+* Source (You have to compile it yourself) (expert)
 
 Prebuilt is the easiest. If you don't know what "compile" means, you will download the prebuilt file.
 
@@ -14,9 +14,9 @@ Source is a little bit more complex. You'll need to clone this repository with G
 * [Vault](http://dev.bukkit.org/server-mods/vault/) (Only needed if you want to use the economy features)
 * EverCoreUtils (Included in the MCTowns Zip archive, **only needed for v2.1.x and earlier**)
 
-## Prebuilt
+## Prebuilt (Easiest, default)
 Download the latest file from the [MCTowns BukkitDev file list.](http://dev.bukkit.org/server-mods/mctowns/files/).
 You also need the dependencies, see below.
 
-## Source
+## Source (Expert)
 If you're one to do this, you probably don't need a tutorial for it. `master` is the stable branch, and in general, the latest build on the BukkitDev file listing was built from `HEAD` of `master`. I'm working on a "programmer's guide" to help with both compiling MCTowns from source and to help with getting started hacking on it yourself, if you know Java.
