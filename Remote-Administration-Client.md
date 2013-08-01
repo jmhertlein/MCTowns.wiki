@@ -1,5 +1,7 @@
+_This feature is still under development and is not yet available._
+
 ## Overview
-Since v2.2.0, MCTowns includes the MCT Remote Admin Client, a cross-platform (GNU/Linux, Windows, Mac) desktop application.to manage your towns without logging in to Minecraft. It also lets you view the MCTowns configuration settings, and view towns, territories, plots, and players in a cleaner fashion than can be done in-game.
+Since v2.3.0, MCTowns includes the MCT Remote Admin Client, a cross-platform (GNU/Linux, Windows, Mac) desktop application.to manage your towns without logging in to Minecraft. It also lets you view the MCTowns configuration settings, and view towns, territories, plots, and players in a cleaner fashion than can be done in-game.
 
 ## Getting Started
 ### Download
