@@ -21,8 +21,7 @@ Each report contains:
 
 ## Configuration
 There are two relevant config options:
-`bugReportHostname = services.jmhertlein.net
-port = 9001`
+`bugReportHostname = services.jmhertlein.net` and `port = 9001`
 
 `bugReportHostname` and `port` are the hostname and port of the server that the reporting daemon will be running on. `services.jmhertlein.net` and `9001` are the defaults, and are where my server will be listening for reports. So, if you want your reports to get to me, leave them as-is and configure your firewall appropriately. If you want to disable automatic bug reporting, set the `hostname` to `none`. **Do not leave it blank.**
 
