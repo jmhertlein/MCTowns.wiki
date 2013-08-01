@@ -2,7 +2,7 @@
 There are only a few configuration options for MCTowns, but what options there are generally change a lot.
 
 ## Configuration File
-The configuration file is located at plugins/MCTowns/config.txt.
+The configuration file is located at `.../plugins/MCTowns/config.yml`.
 
 ## Configuration Options
 
