@@ -28,6 +28,7 @@ MCTowns strives to improve the WorldGuard-centric approach. Indeed, MCTowns can 
 * Metrics Collection
 * [Automatic Bug Reporting](https://github.com/jmhertlein/MCTowns/wiki/Automatic-Bug-Reporting)
 * [Tekkit Support](https://github.com/jmhertlein/MCTowns/wiki/Tekkit-Support)
+* [MCT Programmer's Guide](https://github.com/jmhertlein/MCTowns/wiki/MCTowns-Programmer's-Guide)
 
 ## Feel Like Something's Missing From the Wiki?
 
