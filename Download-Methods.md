@@ -19,4 +19,4 @@ Download the latest file from the [MCTowns BukkitDev file list.](http://dev.bukk
 You also need the dependencies, see below.
 
 ## Source (Expert)
-If you're one to do this, you probably don't need a tutorial for it. `master` is the stable branch, and in general, the latest build on the BukkitDev file listing was built from `HEAD` of `master`. I'm working on a "programmer's guide" to help with both compiling MCTowns from source and to help with getting started hacking on it yourself, if you know Java.
+See the MCT Programmer's Guide for help on this.
