@@ -45,3 +45,7 @@ If you still have your terminal open from last time, type `cd MCTowns` to **c**h
 Now, type `mvn package`. Press enter.
 
 Maven will download all dependencies and compile MCTowns. The JAR will be in the `target` directory.
+
+## Contributing
+
+You're now set to start programming. If you're looking for things to work on, PM Everdras on dev.bukkit.org and let him know you're interested in contributing, and he can probably show you a list of things that need work done on them.
