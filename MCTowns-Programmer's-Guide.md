@@ -4,7 +4,7 @@ This is the launchpad for anyone who wants to either develop for MCTowns, or com
 
 ## Licensing
 
-MCTowns is distributed solely under the GNU General Public License v3. The most important thing to know about this is that it means if you alter MCTowns code or use MCTowns as a dependency, if you distribute your code **_it MUST be licensed under the GPLv3._** To reiterate, if your code is in MCTowns or uses MCTowns, your entire project must be licensed under the GPLv3. 
+MCTowns is distributed solely under the GNU General Public License v3. The most important thing to know about this is that it means if you alter MCTowns code or use MCTowns as a dependency, if you distribute your code **_it MUST be licensed under the GPLv3._** To reiterate, if your code is in MCTowns or uses MCTowns, your entire project must be licensed under the GPLv3. If you do not license your code under the GPLv3, you are committing copyright infringement and a takedown request will be issued to all distributing sites, and you will receive an order to cease and desist. _**MCTowns is free software- keep it that way by using the GPL!**_
 
 ## Installing Required Software
 
