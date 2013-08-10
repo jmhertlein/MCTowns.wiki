@@ -19,4 +19,4 @@ Download the latest file from the [MCTowns BukkitDev file list.](http://dev.bukk
 You also need the dependencies, see below.
 
 ## Source (Expert)
-See the MCT Programmer's Guide for help on this.
+See the [MCT Programmer's Guide](https://github.com/jmhertlein/MCTowns/wiki/MCTowns-Programmer's-Guide) for help on this.
