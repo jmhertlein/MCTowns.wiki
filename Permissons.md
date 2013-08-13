@@ -1,6 +1,8 @@
 ## Overview
 
-MCTowns uses the built-in Bukkit permission API, so any permission management plugin that support it will work with MCTowns. Note that while MCTowns uses Vault, it only uses it for economy features, NOT for permissions.
+MCTowns uses the built-in Bukkit permission API, so any permission management plugin that supports it will work with MCTowns. Note that while MCTowns uses Vault, it only uses it for economy features, NOT for permissions.
+
+In general, most of MCTowns' commands hinge around whether a player is the mayor of a town or not, instead of whether they have a permission node. Keep this in mind as you peruse the permission nodes below.
 
 ## Nodes
 
