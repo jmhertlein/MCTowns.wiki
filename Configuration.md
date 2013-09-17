@@ -8,10 +8,49 @@ The configuration file is located at `.../plugins/MCTowns/config.yml`.
 
 <table>
   <tr>
+    <td>Value Type</td>
+    <td>Explanation</td>
+    <td>Example</td>
+  </tr>
+  <tr>
+    <td>integer</td>
+    <td>An integer.</td>
+    <td>7, 8, 9...</td>
+  </tr>
+  <tr>
+    <td>float</td>
+    <td>A single-precision floating-point number.</td>
+    <td>2.43, 6.555, 1.34543...</td>
+  </tr>
+  <tr>
+    <td>boolean</td>
+    <td>Either 'true' or 'false'</td>
+    <td>true, false</td>
+  </tr>
+  <tr>
+    <td>(empty)</td>
+    <td>In the config, the key exists but there is no value.</td>
+    <td>defaultTown: </td>
+  </tr>
+  <tr>
+    <td>(unlisted)</td>
+    <td>Both the key and value are not listed in the default config.</td>
+    <td></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <td><b>Option Name</b></td>
     <td><b>Type</b></td>
     <td><b>Default Value</b></td>
     <td><b>Description</b></td>
+  </tr>
+  <tr>
+    <td>defaultTown</td>
+    <td>String</td>
+    <td>(empty)</td>
+    <td>If a town name is specified here, players joining the server for the first time will be added to this town.</td>
   </tr>
   <tr>
     <td>economyEnabled</td>
@@ -52,7 +91,7 @@ The configuration file is located at `.../plugins/MCTowns/config.yml`.
   <tr>
     <td>debugModeEnabled</td>
     <td>boolean</td>
-    <td>(empty)</td>
+    <td>(unlisted)</td>
     <td>Whether the plugin should run in debug mode. Don't enable this unless you're debugging.</td>
   </tr>
 </table>
