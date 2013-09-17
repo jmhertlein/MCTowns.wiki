@@ -1,6 +1,6 @@
 ## Overview
 
-Tekkit is the Survival Multiplayer version of the popular Technic modpack. As with most modpacks (and Minecraft mods in general), it is prone to many bugs and is generally somewhat unstable. Tekkit is based on Spout, which offer compatibility for mods written for the Bukkit API. As such, it is theoretically possible to use MCTowns on a Tekkit server.
+Tekkit is the Survival Multiplayer version of the popular Technic modpack. As with most modpacks (and Minecraft mods in general), it is prone to many bugs and is generally somewhat unstable. Tekkit is based on Spout, which offers compatibility for mods written for the Bukkit API. As such, it is theoretically possible to use MCTowns on a Tekkit server.
 
 ## Official Support for Tekkit
 
