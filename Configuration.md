@@ -49,4 +49,10 @@ The configuration file is located at `.../plugins/MCTowns/config.yml`.
     <td>290</td>
     <td>Item ID of the quick-select tool.</td>
   </tr>
+  <tr>
+    <td>debugModeEnabled</td>
+    <td>boolean</td>
+    <td>(empty)</td>
+    <td>Whether the plugin should run in debug mode. Don't enable this unless you're debugging.</td>
+  </tr>
 </table>
