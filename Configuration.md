@@ -4,13 +4,12 @@ There are only a few configuration options for MCTowns, but what options there a
 ## Configuration File
 The configuration file is located at `.../plugins/MCTowns/config.yml`.
 
-## Configuration Options
-
+The table below explains what the 'type' column means in the "Configuration Options" section.
 <table>
   <tr>
-    <td>Value Type</td>
-    <td>Explanation</td>
-    <td>Example</td>
+    <td><b>Value Type</b></td>
+    <td><b>Explanation</b></td>
+    <td><b>Example</b></td>
   </tr>
   <tr>
     <td>integer</td>
@@ -39,6 +38,7 @@ The configuration file is located at `.../plugins/MCTowns/config.yml`.
   </tr>
 </table>
 
+## Configuration Options
 <table>
   <tr>
     <td><b>Option Name</b></td>
