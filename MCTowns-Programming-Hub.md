@@ -8,5 +8,5 @@
 ## Tutorials
 
 * [Getting Started](https://github.com/jmhertlein/MCTowns/wiki/MCTowns-Programmer's-Guide)
-* [Contribution Guidelines]()
+* [Contribution Guidelines](https://github.com/jmhertlein/MCTowns/wiki/Contribution-Guidelines)
 * [Using TownManager]()
