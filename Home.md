@@ -37,3 +37,7 @@ If you feel like any wiki article needs more information added to it, or if you 
 ## How To Get Help
 * Join the MCTowns IRC channel: `#mctowns` at `irc.esper.net`. Don't have an IRC client? [Chat from your browser.](http://webchat.esper.net/?nick=&channels=mctowns)
 * [Send me a PM](http://dev.bukkit.org/home/send-private-message/) on [BukkitDev](http://dev.bukkit.org). You'll need to log in.
+
+## License of Wiki Content
+
+All content in this wiki is licensed under the GNU Free Documentation License. A copy of the license is available [here.](http://www.gnu.org/licenses/fdl.html)
