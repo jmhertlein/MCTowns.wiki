@@ -49,3 +49,31 @@ Maven will download all dependencies and compile MCTowns. The JAR will be in the
 ## Contributing
 
 You're now set to start programming. If you're looking for things to work on, PM Everdras on dev.bukkit.org and let him know you're interested in contributing, and he can probably show you a list of things that need work done on them.
+
+## MCTowns as a Dependency (Maven)
+
+MCTowns is built with Maven, and also has a repository set up to store artifacts. To use them via maven, edit your pom.xml and merge in these lines:
+
+    <repositories>
+        ...
+        <repository>
+            <id>jmh-repo</id>
+            <url>http://maven.jmhertlein.net:4555/~joshua/maven/</url>
+        </repository>
+        ...
+    </repositories>
+
+and
+
+    <dependencies>
+        ...
+        <dependency>
+            <groupId>net.jmhertlein</groupId>
+            <artifactId>MCTowns</artifactId>
+            <version>2.3.0-LTS</version>
+            <scope>provided</scope>
+        </dependency>
+        ...
+    </depedencies>
+
+Run a priming build to download the artifacts and you're good to go.
