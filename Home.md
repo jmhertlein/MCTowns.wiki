@@ -35,8 +35,8 @@ MCTowns strives to improve the WorldGuard-centric approach. Indeed, MCTowns can 
 If you feel like any wiki article needs more information added to it, or if you want a new page made or a certain feature documented (or just anything documented at all), please feel free to [open an issue about it on the issue tracker.](https://github.com/jmhertlein/MCTowns/issues) This requires a Github account, but they're painless and quick to make and it'll make sure the page gets written or improved.
 
 ## How To Get Help
-* Join the MCTowns IRC channel: `#mctowns` at `irc.esper.net`. Don't have an IRC client? [Chat from your browser.](http://webchat.esper.net/?nick=&channels=mctowns)
 * [Send me a PM](http://dev.bukkit.org/home/send-private-message/) on [BukkitDev](http://dev.bukkit.org). You'll need to log in.
+* Join the MCTowns IRC channel: `#mctowns` at `irc.esper.net`. Don't have an IRC client? [Chat from your browser.](http://webchat.esper.net/?nick=&channels=mctowns)
 
 ## License of Wiki Content
 
