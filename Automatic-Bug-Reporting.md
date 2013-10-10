@@ -29,9 +29,27 @@ There are two relevant config options:
 ## Usage
 it is not necessary to run your own bug reporting daemon. The defaults will report bugs to me automatically. If you're not sure how to use this feature or do not know if you need/want to use it, **do not change the defaults, stop reading now, and go do something else.**
 
-To run your own bug reporting daemon (perhaps you have some sort of in-house dev team that handles issues like this?), simply execute the EverCoreUtils jar, like so:
+To run your own bug reporting daemon (perhaps you have some sort of in-house dev team that handles issues like this?), you will need to build the daemon program from source.
 
-`$java -jar EverCoreUtils.jar`
+First, use Git to clone the repository:
+
+    git clone https://github.com/jmhertlein/BugReportReceiverDaemon.git
+
+Now, use Maven to compile it:
+
+    cd <name of dir created by git-clone>
+    mvn package
+
+A jar will be created in the `target` directory. Copy this somewhere safe and execute it with
+
+    java -jar <filename of jar>
+
+To update to a newer version of the daemon, simply `cd` into the directory git-clone made and run
+
+    git pull
+    mvn clean package
+
+And voila, you have an updated jar.
 
 If you're in a UNIX-like environment, I would recommend running it in a GNU screen, like so:
 
