@@ -77,3 +77,7 @@ and
     </depedencies>
 
 Run a priming build to download the artifacts and you're good to go.
+
+## API Documentation
+
+Javadocs can be found [here.](http://jmhertlein.net:4555/~joshua/jd/MCTowns/)
