@@ -9,4 +9,4 @@
 
 * [Getting Started](https://github.com/jmhertlein/MCTowns/wiki/MCTowns-Programmer's-Guide)
 * [Contribution Guidelines](https://github.com/jmhertlein/MCTowns/wiki/Contribution-Guidelines)
-* [Using TownManager]()
+* [Using TownManager - WIP](https://github.com/jmhertlein/MCTowns/wiki/Using-TownManager)
