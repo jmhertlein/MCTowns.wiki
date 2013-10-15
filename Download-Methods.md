@@ -1,4 +1,3 @@
-# Download
 ## Overview
 You have a few options for how to download MCTowns:
 * Prebuilt (binary only) (easiest)
