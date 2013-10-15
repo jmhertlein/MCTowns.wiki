@@ -1,5 +1,6 @@
 ## Overview
-There are only a few configuration options for MCTowns, but what options there are generally change a lot.
+
+Server-wide configuration settings are done in `.../plugins/MCTowns/config.yml`
 
 ## Configuration File
 The configuration file is located at `.../plugins/MCTowns/config.yml`.
