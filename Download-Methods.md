@@ -14,8 +14,8 @@ Source is a little bit more complex. You'll need to clone this repository with G
 * [Vault](http://dev.bukkit.org/server-mods/vault/) (Only needed if you want to use the economy features).
 
 ## Prebuilt (Easiest, default)
-Download the latest file from the [MCTowns BukkitDev file list.](http://dev.bukkit.org/server-mods/mctowns/files/).
-You also need the dependencies, see below.
+Download the latest file from the [MCTowns BukkitDev file list](http://dev.bukkit.org/server-mods/mctowns/files/).
+You also need the dependencies, see above.
 
 ## Source (Expert)
 See the [MCT Programmer's Guide](https://github.com/jmhertlein/MCTowns/wiki/MCTowns-Programmer's-Guide) for help on this.
