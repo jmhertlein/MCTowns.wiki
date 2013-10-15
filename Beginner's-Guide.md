@@ -61,3 +61,14 @@ Move the JAR file into `$installPrefix/plugins/`.
 Now, start and stop the server again (as you saw above).
 
 MCTowns is now fully installed and configuration files have been generated in `$installPrefix/plugins/MCTowns/`.
+
+### Configuration and Usage
+
+Refer to these pages for configuration and usage:
+
+* [General Overview](https://github.com/jmhertlein/MCTowns/wiki/Concepts)
+* [Using WorldEdit and WorldGuard](http://wiki.sk89q.com/wiki/WorldGuard/Regions)
+* [Creating and Managing Towns - Admin](https://github.com/jmhertlein/MCTowns/wiki/Creating-and-Managing-Towns-(Admin\))
+* [ Managing Your Town - Mayor](https://github.com/jmhertlein/MCTowns/wiki/Managing-Your-Town-(Mayor\))
+
+Refer to the [rest of the wiki](https://github.com/jmhertlein/MCTowns/wiki) for further help.
