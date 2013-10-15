@@ -7,7 +7,12 @@ Right now, when it comes to towns, the two popular approaches are either using T
 
 MCTowns strives to improve the WorldGuard-centric approach. Indeed, MCTowns can be viewed simply as a glorified "wrapper" for WorldGuard. MCTowns provides commands and structure to fuse the raw regions of WorldGuard together with the concepts that come with towns.
 
+
 ## Installation
+
+If you are an absolute beginner to CraftBukkit, start with the [Beginner's Guide](https://github.com/jmhertlein/MCTowns/wiki/Beginner's-Guide).
+
+Otherwise (if you already know how to use CraftBukkit), start here:
 * [Download](https://github.com/jmhertlein/MCTowns/wiki/Download-Methods)
 * [Install](https://github.com/jmhertlein/MCTowns/wiki/Installation-Guide)
 * [Configure](https://github.com/jmhertlein/MCTowns/wiki/Configuration)
