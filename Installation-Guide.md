@@ -13,5 +13,6 @@ A base installation is very simple.
 3. Place the two .jar files (MCTowns.jar and EverCoreUtils.jar) that were extracted from the ZIP into your `.../plugins/` folder.
 4. Start your server.
 
+## Configuration
 
 Now you're all set! Next, either start using it or [configure](https://github.com/jmhertlein/MCTowns/wiki/Configuration) it to your liking.
