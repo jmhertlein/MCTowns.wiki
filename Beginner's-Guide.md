@@ -50,17 +50,9 @@ The server is now fully prepared.
 
 ## MCTowns
 
-### Download
+### Setting Up
 
-Download the latest 'Release' file from the [MCTowns download page.](http://dev.bukkit.org/bukkit-plugins/mctowns/files/)
-
-### Installation
-
-Move the JAR file into `$installPrefix/plugins/`.
-
-Now, start and stop the server again (as you saw above).
-
-MCTowns is now fully installed and configuration files have been generated in `$installPrefix/plugins/MCTowns/`.
+Follow [these pages](https://github.com/jmhertlein/MCTowns/wiki/Download-Methods), then refer back to here.
 
 ### Configuration and Usage
 
