@@ -96,3 +96,7 @@ The table below explains what the 'type' column means in the "Configuration Opti
     <td>Whether the plugin should run in debug mode. Don't enable this unless you're debugging.</td>
   </tr>
 </table>
+
+## Permissions
+
+To set up permissions, see the [Permissions](https://github.com/jmhertlein/MCTowns/wiki/Permissons) page.
