@@ -18,3 +18,7 @@ You also need the dependencies, see above.
 
 ## Source (Expert)
 See the [MCT Programmer's Guide](https://github.com/jmhertlein/MCTowns/wiki/MCTowns-Programmer's-Guide) for help on this.
+
+## Installation
+
+Move on to [Installation.](https://github.com/jmhertlein/MCTowns/wiki/Installation-Guide)
