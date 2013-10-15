@@ -11,8 +11,7 @@ Source is a little bit more complex. You'll need to clone this repository with G
 ## Dependencies
 * [WorldEdit](http://dev.bukkit.org/server-mods/worldedit/)
 * [WorldGuard](http://dev.bukkit.org/server-mods/worldguard/)
-* [Vault](http://dev.bukkit.org/server-mods/vault/) (Only needed if you want to use the economy features)
-* EverCoreUtils (Included in the MCTowns Zip archive, **only needed for v2.1.x and earlier**)
+* [Vault](http://dev.bukkit.org/server-mods/vault/) (Only needed if you want to use the economy features).
 
 ## Prebuilt (Easiest, default)
 Download the latest file from the [MCTowns BukkitDev file list.](http://dev.bukkit.org/server-mods/mctowns/files/).
