@@ -16,7 +16,7 @@ You need to select a directory to place the server's files in. Where you put it 
 
 ### Priming Run
 
-You should start the server for the first time, then immediately stop it. This is a 'priming run' and generates configuration files and folder that you will probably want to edit.
+You should start the server for the first time, then immediately stop it. This is a 'priming run' and generates configuration files and directories that you will probably want to edit.
 
 Open a shell (UNIX) or Command Prompt/cmd.exe (Windows) and run the following commands:
 
