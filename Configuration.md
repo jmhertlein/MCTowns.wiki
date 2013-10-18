@@ -63,7 +63,7 @@ The table below explains what the 'type' column means in the "Configuration Opti
     <td>mayorsCanBuyTerritories</td>
     <td>boolean</td>
     <td>false</td>
-    <td>Whether or not mayors can create territories with `/town add territory` by paying money on a per-column basis (defined by pricePerXZBlock.</td>
+    <td>Whether or not mayors can create territories with `/town add territory` by paying money on a per-column basis (defined by pricePerXZBlock).</td>
   </tr>
   <tr>
     <td>pricePerXZBlock</td>
