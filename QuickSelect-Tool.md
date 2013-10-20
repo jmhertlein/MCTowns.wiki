@@ -13,12 +13,12 @@ Look for the part that looks like this:
 Change the `290` in the second line to the material ID of whatever tool you want to use. The default is the wooden hoe, which is ID 290.
 
 ## Usage
-To use the QuickSelect tool, you must first set your active Town. Then, simply hold the tool in your hand and click on the block whose regions you wish to select. MCTowns will then set your active Territory, District, and Plot to the regions of those types that the clicked block belongs to.
+**To use the QuickSelect tool, you must first set your active Town.** The QS tool will only select regions which are in your active Town. Then, simply hold the tool in your hand and click on the block whose regions you wish to select. MCTowns will then set your active Territory, District, and Plot to the regions of those types that the clicked block belongs to.
 
 Example:
 I have a house. My house is in the plot `myplot` which is in the district `mydistrict` which is in the Territory `myterritory` which is in the Town `mytown.`
 
-I want to select the plot that my house is in. Rather than set it manually, I'm going to use my handy-dandy quickselect tool. My server owner has set the quickselect tool to be a golden axe. So, I hold the axe in my hand and click any block in my house, be it the ground or wall or whatever, since they're all in the region I want to select. I then get a message similar to "Active regions set to: Territory: myterritory, District: mydistrict, Plot: myplot".
+I want to select the plot that my house is in. Rather than set it manually, I'm going to use my handy-dandy quickselect tool. My server owner has set the quickselect tool to be a golden axe. So, I hold the axe in my hand and click any block in my house, be it the ground or wall or whatever, since they're all in the region I want to select. I then get a message similar to "Active regions set to: Town: mytown, Territory: myterritory, Plot: myplot".
 
 My active town is already set, since it's set by default to the town I am a member of. Now I can modify any regions that I have permission to.
 
