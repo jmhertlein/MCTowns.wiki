@@ -4,7 +4,7 @@ TownManager is probably the most important class in MCTowns. It provides API for
 
 ## Reference API
 
-You should peruse TownManager's documentation [here.](http://jmhertlein.net:4555/~joshua/jd/MCTowns/net/jmhertlein/mctowns/database/TownManager.html)
+You should peruse TownManager's documentation [here.](http://jmhertlein.net/~joshua/jd/MCTowns/net/jmhertlein/mctowns/database/TownManager.html)
 
 ## 'Get' Operations
 
