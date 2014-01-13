@@ -16,7 +16,7 @@ This method must only be called after MCTowns' onEnable method has run.
 
 ### Getting a Town Object
 
-Simply call [TownManager::getTown(String)](http://jmhertlein.net:4555/~joshua/jd/MCTowns/net/jmhertlein/mctowns/database/TownManager.html#getTown(java.lang.String\)).
+Simply call [TownManager::getTown(String)](http://jmhertlein.net/~joshua/jd/MCTowns/net/jmhertlein/mctowns/database/TownManager.html#getTown(java.lang.String\)).
 
 Example:
 
@@ -24,7 +24,7 @@ Example:
 
 ### Getting a Territory Object
 
-Call [TownManager::getTerritory()](http://jmhertlein.net:4555/~joshua/jd/MCTowns/net/jmhertlein/mctowns/database/TownManager.html#getTerritory(java.lang.String\)).
+Call [TownManager::getTerritory()](http://jmhertlein.net/~joshua/jd/MCTowns/net/jmhertlein/mctowns/database/TownManager.html#getTerritory(java.lang.String\)).
 
 Example:
 
@@ -39,7 +39,7 @@ or, to get all Territories in a Town, for instance...
 
 ### Getting a Plot Object
 
-Call [TownManager::getPlot()](http://jmhertlein.net:4555/~joshua/jd/MCTowns/net/jmhertlein/mctowns/database/TownManager.html#getPlot(java.lang.String\)).
+Call [TownManager::getPlot()](http://jmhertlein.net/~joshua/jd/MCTowns/net/jmhertlein/mctowns/database/TownManager.html#getPlot(java.lang.String\)).
 
 Example:
 
