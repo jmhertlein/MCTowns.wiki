@@ -48,7 +48,7 @@ Example:
 or, to get all Plots in a Territory, for instance...
 
     Territory t = ...
-    List<Plot> plotss = new LinkedList<>();
+    List<Plot> plots = new LinkedList<>();
     for(String plotName : t.getPlotsCollection())
         plots.add(manager.getPlot(plotName));
 
