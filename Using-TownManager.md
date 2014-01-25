@@ -56,4 +56,25 @@ or, to get all Plots in a Territory, for instance...
 
 ## Creating New Towns
 
-TODO...
+To create a new town, simply call TownManager::addTown(String, Player)
+
+    MCTowns.getTownManager().addTown("townName", Bukkit.getPlayer("MayorName"));
+
+## Creating Regions
+
+To create a new Territory or Plot, call the corresponding TownManager functions.
+
+    Town t = (parent town)
+    World w = (world territ will be in)
+    ProtectedRegion reg = (the WorldGuard region that defines the territ)
+    String territName = MCTownsRegion.formatRegionName(t, TownLevel.TERRITORY, "myTerritoryName");
+    MCTowns.getTownManager().addTerritory(territName, w, reg, t);
+
+Similarly, with Plots,
+
+    Town t = (parent town)
+    World w = (world territ will be in)
+    Territory parentTerritory = (parent territory)
+    ProtectedRegion reg = (the WorldGuard region that defines the plot)
+    String plotName = MCTownsRegion.formatRegionName(t, TownLevel.PLOT, "myPlotName");
+    MCTowns.getTownManager().addPlot(plotName, w, reg, t, parentTerritory);
