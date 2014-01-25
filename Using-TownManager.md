@@ -73,7 +73,7 @@ To create a new Territory or Plot, call the corresponding TownManager functions.
 Similarly, with Plots,
 
     Town t = (parent town)
-    World w = (world territ will be in)
+    World w = (world plot will be in)
     Territory parentTerritory = (parent territory)
     ProtectedRegion reg = (the WorldGuard region that defines the plot)
     String plotName = MCTownsRegion.formatRegionName(t, TownLevel.PLOT, "myPlotName");
