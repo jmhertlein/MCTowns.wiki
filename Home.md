@@ -24,7 +24,7 @@ Otherwise (if you already know how to use CraftBukkit), start here:
 
 ## Topics
 * [WorldGuard and WorldEdit Tutorial](http://wiki.sk89q.com/wiki/WorldGuard/Regions)
-* [Creating and Managing Towns (Admin)](https://github.com/jmhertlein/MCTowns/wiki/Creating-and-Managing-Towns-(Admin\))
+* [Creating and Managing Towns (Admin)](https://github.com/jmhertlein/MCTowns/wiki/Creating-and-Managing-Towns-(Admin))
 * [Managing Your Town (Mayor)](https://github.com/jmhertlein/MCTowns/wiki/Managing-Your-Town-(Mayor))
 * [Joining and Leaving Towns](https://github.com/jmhertlein/MCTowns/wiki/Joining-and-Leaving-Towns)
 * [Tools](https://github.com/jmhertlein/MCTowns/wiki/Tools)
