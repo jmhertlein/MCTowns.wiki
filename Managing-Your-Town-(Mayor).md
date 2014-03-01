@@ -33,3 +33,9 @@ Things to note:
 
 # Inviting Players to Join Your Town
 To find out how to actually get people into your town, check the [Joining and Leaving Towns page.](https://github.com/jmhertlein/MCTowns/wiki/Joining-and-Leaving-Towns)
+
+# Setting Town Spawn
+
+Use this command:
+
+    /town spawn set
