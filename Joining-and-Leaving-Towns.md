@@ -25,6 +25,7 @@ Mayors are responsible for sending out invitations.
 
 * To send an invitation, run the command `/town add player <player name>`
 * To cancel an invitation, run the command `/town remove invite <player name>`
+* To accept the invitation, the player should run `/mct join <town name>`
 
 # Submitting Requests
 Players can submit requests to join towns.
