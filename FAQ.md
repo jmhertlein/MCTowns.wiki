@@ -11,7 +11,7 @@ If you just plain don't have Java 7 (probably the most likely reason you're read
 Sun's Java 7 implementation can be downloaded from this link: http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1637588.html
 
 ## I get an "Internal exception occurred..." when running all/most of of the MCTowns commands!
-Please make sure you have [[http://dev.bukkit.org/server-mods/mctowns/pages/dependencies/|all MCTowns' dependencies]] installed.
+Please make sure you have [all MCTowns' dependencies](http://dev.bukkit.org/server-mods/mctowns/pages/dependencies/) installed.
 
 ## I want mayors to be able to add territories on their own, but I don't want to use an economy system, so I can't just set the price to 0
 Simply set "economy enabled" to false, then set "mayors can buy plots" to true and set the price to 0. It'll all work out, trust me. And if it doesn't, open a ticket and I'll fix it.
