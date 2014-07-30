@@ -22,6 +22,9 @@ Otherwise (if you already know how to use CraftBukkit), start here:
 * [Concepts](https://github.com/jmhertlein/MCTowns/wiki/Concepts)
 * [Commands](https://github.com/jmhertlein/MCTowns/wiki/CLI-Commands-List-(Comprehensive))
 
+## FAQ
+* [[FAQ]]
+
 ## Topics
 * [WorldGuard and WorldEdit Tutorial](http://wiki.sk89q.com/wiki/WorldGuard/Regions)
 * [Creating and Managing Towns (Admin)](https://github.com/jmhertlein/MCTowns/wiki/Creating-and-Managing-Towns-(Admin))
