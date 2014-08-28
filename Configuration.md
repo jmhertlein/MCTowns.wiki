@@ -96,7 +96,7 @@ The table below explains what the 'type' column means in the "Configuration Opti
     <td>Whether the plugin should run in debug mode. Don't enable this unless you're debugging.</td>
   </tr>
   <tr>
-    <td>territoryXZSizeLimit</td?
+    <td>territoryXZSizeLimit</td>
     <td>integer</td>
     <td>800</td>
     <td>Maximum number of tiles in the XZ plane that a mayor can use when making a territory. MCT Admins bypass this limit.</td>
