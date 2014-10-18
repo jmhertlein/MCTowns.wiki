@@ -6,6 +6,8 @@ CraftBukkit is the reference implementation of the Bukkit API. There are a few o
 
 Download the [latest recommended build (the big green button)](http://dl.bukkit.org/).
 
+**NOTE: AS OF THE DMCA TAKEDOWN, YOU WILL NEED TO FIND SOME OTHER WAY TO OBTAIN CRAFTBUKKIT OR ANOTHER BUKKIT IMPLEMENTATION.**
+
 ### Choose a Directory
 
 You need to select a directory to place the server's files in. Where you put it is up to you- we will refer to this folder as `$installPrefix`. Move or copy craftbukkit.jar to this folder. The file structure now looks like this:
