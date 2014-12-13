@@ -33,8 +33,7 @@ Otherwise (if you already know how to use CraftBukkit), start here:
 * [Tools](https://github.com/jmhertlein/MCTowns/wiki/Tools)
 * [Backups](https://github.com/jmhertlein/MCTowns/wiki/Backups)
 * Metrics Collection
-* [Automatic Bug Reporting](https://github.com/jmhertlein/MCTowns/wiki/Automatic-Bug-Reporting)
-* [Tekkit Support](https://github.com/jmhertlein/MCTowns/wiki/Tekkit-Support)
+* [Town Banks](https://github.com/jmhertlein/MCTowns/wiki/Town-Bank)
 * [MCT Programmer's Hub](https://github.com/jmhertlein/MCTowns/wiki/MCTowns-Programming-Hub)
 
 ## Feel Like Something's Missing From the Wiki?
