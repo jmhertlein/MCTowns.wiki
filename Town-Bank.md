@@ -1,5 +1,3 @@
-# Town Banks
-
 ## Overview
 
 MCTowns provides both a bank for blocks and for currency. The currency bank is just a simple holder for currency that anyone can deposit into, and only mayors and assistants can take from. The block bank has both a deposit box, and the actual bank. Anyone can use the deposit box to place items into the bank, but only mayors and their assistants can access the bank itself to view or remove items.
