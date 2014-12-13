@@ -106,21 +106,17 @@ This section will list and explain the purpose of each command MCTowns uses.
 
 * Sets your active town to the town you are a member of. Normally, this command only needs to be run under one condition: Your town has been created and the server has not been restarted (or the plugin hasn't been purged) since the town was made. This command is only here for the off-chance that you manage to somehow displace your active town, and has no permission node associated with it.
 
- /town bank deposit <block name> <amount>
+ /town bank deposit blocks
 
-* Deposits the indicated amount of the specified block into your town's block bank.
-
- /town bank deposit hand <amount>
-
-* Deposits the indicated amount of whatever is in your hand into your town's block bank.
+* Opens the deposit box interface to deposit blocks into your town's bank.
 
  /town bank deposit currency <amount>
 
 * Deposits the indicated amount of currency into your town's coffers. Requires the economy be enabled.
 
- /town bank withdraw <block name> <amount>
+ /town bank withdraw blocks
 
-* Withdraws the specified amount of the indicated block from your town's block bank.
+* Opens the town block bank interface to withdraw blocks.
 
  /town bank withdraw currency <amount>
 
