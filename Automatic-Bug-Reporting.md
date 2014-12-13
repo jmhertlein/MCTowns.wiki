@@ -1,5 +1,5 @@
 ## Overview
-Automatic bug reporting is a feature introduced in MCTowns v2.1.0.  If an unhandled exception occurs (the kind of error that would normally print a stack trace to your logs), it will instead use TCP/IP to transfer a record of what happened over the network to a server where I can collect them.
+Automatic bug reporting is a feature introduced in MCTowns v2.1.0 and discontinued in 2.4.0.  If an unhandled exception occurs (the kind of error that would normally print a stack trace to your logs), it will instead use TCP/IP to transfer a record of what happened over the network to a server where I can collect them.
 
 If you want some feedback about a bug report, feel free to open a ticket in the BukkitDev issue tracker, and just mention that your bug was automatically report. You should still describe what you were doing when the bug occurred. If you can post what your public IP was when the bug occurred, that will make figuring out which bug report is yours much easier.
 
