@@ -42,7 +42,6 @@ If you feel like any wiki article needs more information added to it, or if you 
 
 ## How To Get Help
 * [Send me a PM](http://dev.bukkit.org/home/send-private-message/) on [BukkitDev](http://dev.bukkit.org). You'll need to log in.
-* Join the MCTowns IRC channel: `#mctowns` at `irc.esper.net`. Don't have an IRC client? [Chat from your browser.](http://webchat.esper.net/?nick=&channels=mctowns)
 
 ## License of Wiki Content
 
