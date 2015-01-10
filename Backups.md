@@ -1,6 +1,6 @@
 ## Overview
 
-Backups are important. Why? Because things happen, and no, [RAID](http://serverfault.com/questions/2888/why-is-raid-not-a-backup) [is](http://www.2brightsparks.com/resources/articles/RAID-is-not-a-backup-solution.html) [not](http://www.smallnetbuilder.com/nas/nas-features/31745-data-recovery-tales-raid-is-not-backup) [a](http://www.overclock.net/t/1254683/why-raid-is-not-a-backup-solution) [backup](http://www.andrewdaceyphotography.com/tech-tuesdays/raid-is-not-back-up/). This article will detail in a simple manner where important files are kept in MCTowns, and what you can do on a regular basis to back them up.
+Backups are important. Why? Because things happen, and no, [RAID](http://serverfault.com/questions/2888/why-is-raid-not-a-backup) [is](http://www.2brightsparks.com/resources/articles/RAID-is-not-a-backup-solution.html) [not](http://www.smallnetbuilder.com/nas/nas-features/31745-data-recovery-tales-raid-is-not-backup) [a](http://www.overclock.net/t/1254683/why-raid-is-not-a-backup-solution) [backup](http://www.andrewdaceyphotography.com/tech-tuesdays/raid-is-not-back-up/). This article will detail where important files are kept in MCTowns, and what you can do on a regular basis to back them up.
 
 ## Important Files
 
