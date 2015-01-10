@@ -8,13 +8,11 @@ All MCTowns files are located in .../plugins/MCTowns/. If you want, just back up
 
 * `MCTowns/saves/` - All town data is saved here.
 * `MCTowns/saves/.meta.yml` - This file holds a list of all town names and all regions. Without this, no towns or regions will load.
-* `MCTowns/auth_keys/` - Public keys of users who can connect with the MCTowns remote client are kept here
-* `MCTowns/rsa_keys/` - This directory holds the MCTRA daemon's RSA keys (i.e. its identity)
 * `MCTowns/config.yml` - This file holds the configuration for the plugin.
 
 ## Backup Strategies
 
-These will vary from system to system, and I have no experience with this sort of thing on Windows (also, why would you use Windows if you care about stability...?). However, I will detail a few backup strategies for GNU/Linux systems. These should all be cross-distribution as long as you install the right packages.
+These will vary from system to system, and I have no experience with this sort of thing on Windows. However, I will detail a few backup strategies for GNU/Linux systems. These should all be cross-distribution as long as you install the right packages.
 
 ### Cron jobs
 
