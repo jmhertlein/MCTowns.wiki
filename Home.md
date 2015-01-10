@@ -19,17 +19,20 @@ Otherwise (if you already know how to use CraftBukkit), start here:
 * [Permissions](https://github.com/jmhertlein/MCTowns/wiki/Permissons)
 
 ## Usage
+### Overview
 * [Concepts](https://github.com/jmhertlein/MCTowns/wiki/Concepts)
 * [Commands](https://github.com/jmhertlein/MCTowns/wiki/CLI-Commands-List-(Comprehensive))
+
+### How-To
+* [Creating and Managing Towns (Admin)](https://github.com/jmhertlein/MCTowns/wiki/Creating-and-Managing-Towns-(Admin))
+* [Managing Your Town (Mayor)](https://github.com/jmhertlein/MCTowns/wiki/Managing-Your-Town-(Mayor))
+* [Joining and Leaving Towns](https://github.com/jmhertlein/MCTowns/wiki/Joining-and-Leaving-Towns)
 
 ## FAQ
 * [[FAQ]]
 
 ## Topics
 * [WorldGuard and WorldEdit Tutorial](http://wiki.sk89q.com/wiki/WorldGuard/Regions)
-* [Creating and Managing Towns (Admin)](https://github.com/jmhertlein/MCTowns/wiki/Creating-and-Managing-Towns-(Admin))
-* [Managing Your Town (Mayor)](https://github.com/jmhertlein/MCTowns/wiki/Managing-Your-Town-(Mayor))
-* [Joining and Leaving Towns](https://github.com/jmhertlein/MCTowns/wiki/Joining-and-Leaving-Towns)
 * [Tools](https://github.com/jmhertlein/MCTowns/wiki/Tools)
 * [Backups](https://github.com/jmhertlein/MCTowns/wiki/Backups)
 * Metrics Collection
