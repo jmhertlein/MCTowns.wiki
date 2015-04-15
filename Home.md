@@ -28,6 +28,7 @@ Otherwise (if you already know how to use CraftBukkit), start here:
 * [Managing Your Town (Mayor)](https://github.com/jmhertlein/MCTowns/wiki/Managing-Your-Town-(Mayor))
 * [Joining and Leaving Towns](https://github.com/jmhertlein/MCTowns/wiki/Joining-and-Leaving-Towns)
 * [Town Banks](https://github.com/jmhertlein/MCTowns/wiki/Town-Bank)
+* [Setting Plots For Sale](https://github.com/jmhertlein/MCTowns/wiki/How-To:-Set-Up-a-Town-With-Plots-for-Sale)
 
 ## FAQ
 * [[FAQ]]
