@@ -42,3 +42,7 @@ Finally, we need to put up the sign announcing its sale.
 Beyond this, when you actually run `/plot sign build`, the sign will be pointed so it is facing you. So if you want the sign to point a different direction, simply move yourself and run `/plot sign demolish` and `/plot sign build` again.
 
 ![Move your character to change the direction the sign faces.](https://i.imgur.com/RaLdPLT.png)
+
+## Buying the Plot
+
+For a player to buy the plot, they simply have to punch it, then run `/mct confirm`. If they have enough money, the plot will now be theirs! And if the town uses the "economyJoins" method, then players can do this even if they are not a member of the town and they will automatically join the town.
