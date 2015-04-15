@@ -1,0 +1,35 @@
+# Overview
+
+It's not uncommon that you will want players to be able to purchase plots from your town. This is usually used in conjunction with players joining your town by purchasing a plot. This article will detail the steps required to achieve this.
+
+# Configuration
+
+**Please make sure you have both Vault and a Vault-compatible economy plugin installed.**
+
+In `/plugins/MCTowns/config.yml`, you need to change the following line:
+
+    economyEnabled: false
+
+to
+
+    economyEnabled: true
+
+# Usage
+
+In our example, the blue blocks are the outline of the territory, and the yellow outline is the plot. 
+
+First, we need to enable "buyableplots" for the town.
+
+    /town economy buyableplots true
+
+Then we need to set the specific plot as buyable.
+
+    /plot economy forsale true
+
+Finally, we need to put up the sign announcing its sale.
+
+    /plot sign build
+
+`/plot sign build` is a bit of a special command. It constructs a sign in where it thinks the "middle" of the plot is. This is usually pretty reliable, but if you have a plot that has an unusual shape or multiple levels (i.e. if the plot is for a pre-build house and you want the sign inside the house, instead of on the roof) you may need to run `/plot sign setpos` to set the sign's position- simply look at the block you want the sign to be *on top of* and run the command. 
+
+Beyond this, when you actually run `/plot sign build`, the sign will be pointed so it is facing you. So if you want the sign to point a different direction, simply move yourself and run `/plot sign demolish` and `/plot sign build` again.
