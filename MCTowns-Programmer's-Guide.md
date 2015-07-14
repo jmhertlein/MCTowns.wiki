@@ -58,7 +58,7 @@ MCTowns is built with Maven, and also has a repository set up to store artifacts
         ...
         <repository>
             <id>jmh-repo</id>
-            <url>http://maven.jmhertlein.net:4555/~joshua/maven/</url>
+            <url>http://maven.jmhertlein.net/~joshua/maven/</url>
         </repository>
         ...
     </repositories>
@@ -80,4 +80,4 @@ Run a priming build to download the artifacts and you're good to go.
 
 ## API Documentation
 
-Javadocs can be found [here.](http://jmhertlein.net:4555/~joshua/jd/MCTowns/)
+Javadocs can be found [here.](http://jmhertlein.net/~joshua/jd/MCTowns/)
