@@ -1,9 +1,9 @@
 ## Resources
 
-* [Javadoc API Documentation](http://jmhertlein.net:4555/~joshua/jd/MCTowns/)
+* [Javadoc API Documentation](http://jmhertlein.net/~joshua/jd/MCTowns/)
 * [GitHub Page](https://github.com/jmhertlein/MCTowns)
 * [BukkitDev Page](http://dev.bukkit.org/bukkit-plugins/mctowns/)
-* [Maven Repository](http://jmhertlein.net:4555/~joshua/maven/)
+* [Maven Repository](http://jmhertlein.net/~joshua/maven/)
 
 ## Tutorials
 
