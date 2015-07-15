@@ -38,3 +38,5 @@ Sometimes things just aren't meant to be.
 
 * To refuse a request (as a mayor), run `/town remove request <player name>`
 * To reject an invitation (as a player), run `/mct refuse <town name>`
+
+To leave a town yourself do /town remove self
